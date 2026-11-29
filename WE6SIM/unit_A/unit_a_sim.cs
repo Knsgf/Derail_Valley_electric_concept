@@ -53,19 +53,18 @@ internal partial class unit_A_sim: electric_device
     private readonly resistor_heat         _resistor_grid;
     private readonly field_inductor_shunts _inductor_shunts;
 
-    private readonly pantograph                 _pantograph;
-    private readonly roof_busbar                _roof_bus;
-    private readonly main_circuit_breaker       _main_breaker;
-    private readonly traction_motor[]           _traction_motors;
-    private readonly exciter                    _regenerative_field;
-    private readonly blower_controller          _blowers;
-    private readonly throttle_controller        _throttle_controller;
-    private readonly control_stand              _control_stand;
-    private readonly red_ditch_light_controller _red_light_controller;
-    private readonly dummy_voltage_regulator    _traction_motor_temperature;
-    private readonly electricity_meter          _meter;
-    private readonly throttle_HUD               _HUD_notch_readout;
-    private readonly IEnumerator                _simulation_cycle;
+    private readonly pantograph              _pantograph;
+    private readonly roof_busbar             _roof_bus;
+    private readonly main_circuit_breaker    _main_breaker;
+    private readonly traction_motor[]        _traction_motors;
+    private readonly exciter                 _regenerative_field;
+    private readonly blower_controller       _blowers;
+    private readonly throttle_controller     _throttle_controller;
+    private readonly control_stand           _control_stand;
+    private readonly dummy_voltage_regulator _traction_motor_temperature;
+    private readonly electricity_meter       _meter;
+    private readonly throttle_HUD            _HUD_notch_readout;
+    private readonly IEnumerator             _simulation_cycle;
     
     private readonly TrainCar _unit;
 
@@ -179,7 +178,6 @@ internal partial class unit_A_sim: electric_device
         new_control_stand.register_handler(           "sander",            synchronise_sander, needs_power: false);
         set_independent_brake = new_control_stand.create_setter("independent_brake");
         toggle_sander         = new_control_stand.create_setter(           "sander");
-        _red_light_controller = new(_appliances, ports);
 
         _throttle_controller = new(this);
         new_control_stand.register_handler("reverser_handle",      reverser_handler, default_setting: 0.5f);
@@ -337,7 +335,8 @@ internal partial class unit_A_sim: electric_device
 
     private void reverser_handler(float raw_reverser)
     {
-        reverser_handler(raw_reverser, selector_switched: false);
+        if (_cab_active)
+            reverser_handler(raw_reverser, selector_switched: false);
     }
 
     private void throttle_handler(float raw_throttle)
@@ -474,7 +473,7 @@ internal partial class unit_A_sim: electric_device
             if (!breaker_trip && port_value_signal_active(_BA1, (int) BA1_signals.breaker_engage))
                 _main_breaker.toggle_on(1.0f);
             
-            float unit_B_reverser = 1.0f - extract_signal_from_port_value(_BA1, (int) BA1_signals.reverser, (int) BA1_shift.reverser) / 2.0f;
+            float unit_B_reverser = extract_signal_from_port_value(_BA1, (int) BA1_signals.reverser, (int) BA1_shift.reverser) / 2.0f;
             Main.log($"Rev {unit_B_reverser}");
             reverser_handler(unit_B_reverser, selector_switched: false);
             handle_relay(_BA1, BA1_signals.throttle, BA1_shift.throttle, throttle_last_notch    ,      throttle_handler);
@@ -815,7 +814,6 @@ internal partial class unit_A_sim: electric_device
             _blowers.Dispose();
             _contactors.Dispose();
             _control_stand.Dispose();
-            _red_light_controller.Dispose();
             _simulation.SimulationFlow.TickEvent -= update_gauges_and_external_ports;
             _control_BA1.ValueUpdatedInternally  -= MU_BA1_control;
             _control_BA2.ValueUpdatedInternally  -= MU_BA2_control;
