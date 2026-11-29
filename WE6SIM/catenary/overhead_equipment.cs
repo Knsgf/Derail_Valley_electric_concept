@@ -20,7 +20,7 @@ namespace electric_sim.catenary;
 
 public partial class overhead_equipment
 {
-    const int scenery_tree_objects_per_node = 64, wires_tree_objects_per_node = 4;
+    const int scenery_tree_objects_per_node = 64, wires_tree_objects_per_node = 4, default_catenary_bundles = 2;
     
     public enum pole_kind { Ground, Bridge, Tunnel, Bracket, SideRail, PlatformArch, BridgeInsulators };
     public enum cantilever_kind { Inner, OutwardsInner, MiddleInner, Middle, InwardsOuter, Outer };
@@ -41,6 +41,9 @@ public partial class overhead_equipment
 
     private static overhead_equipment? _system;
     private static int                 _default_rendering_distance = 500;
+    private static List<string>        _catenary_bundles           = [ "catenary", "catenary_interchange" ];
+    private static List<string>        _catenary_bundle_suffixes   = [         "",                 "_NEI" ];
+    private static bool                _bundle_path_added          = false;
 
     private int  _last_x, _last_z;
     private int  _visible_distance_fixed = _default_rendering_distance * fixed_divider, _visibility_check_distance = (_default_rendering_distance * fixed_divider) >> 3;
@@ -82,6 +85,15 @@ public partial class overhead_equipment
                 _system._visibility_check_distance = _system._visible_distance_fixed >> 3;
                 _system._scenery_changed           = true;
             }
+        }
+    }
+
+    public static void add_catenary_bundle(string bundle_path, string suffix)
+    {
+        if (!_catenary_bundles.Contains(bundle_path))
+        { 
+            _catenary_bundles.Add        (bundle_path); 
+            _catenary_bundle_suffixes.Add(     suffix);
         }
     }
 
@@ -167,7 +179,7 @@ public partial class overhead_equipment
         _scenery_changed = _all_objects.Count > 0;
     }
 
-    private void load_scenery_from_bundle(AssetBundle scenery, string location_name)
+    private void load_scenery_from_bundle(AssetBundle scenery, string suffix, string location_name)
     {
         string raw_scenery;
         try
@@ -176,10 +188,30 @@ public partial class overhead_equipment
         }
         catch (Exception _)
         {
-            raw_scenery = scenery.LoadAsset<TextAsset>($"Assets/Catenary/Scenery/scenery_{location_name}.json")?.text
+            raw_scenery = scenery.LoadAsset<TextAsset>($"Assets/Catenary/Scenery{suffix}/scenery_{location_name}.json")?.text
                 ?? throw new FileNotFoundException($"No {location_name} location");
         }
         stuff_scenery(raw_scenery, no_saving: true);
+    }
+
+    private void load_scenery_bundle(string bundle_name, string suffix)
+    {
+        AssetBundle catenary = AssetBundle.LoadFromFile(bundle_name) ?? throw new FileNotFoundException("Not found " + bundle_name);
+        _loaded_bundles.Add(catenary);
+        foreach (string asset_name in catenary.GetAllAssetNames())
+        {
+            string lowercase_name = asset_name.ToLower();
+            if (lowercase_name.EndsWith(".json"))
+            {
+                int location_index = lowercase_name.LastIndexOf("scenery_");
+                if (location_index < 0)
+                    continue;
+                location_index        += "scenery_".Length;
+                int location_end_index = asset_name.Length - ".json".Length;
+                if (location_index < location_end_index)
+                    load_scenery_from_bundle(catenary, suffix, asset_name.Substring(location_index, location_end_index - location_index));
+            }
+        }
     }
 
     internal static void set_up(ModEntry mod)
@@ -194,22 +226,20 @@ public partial class overhead_equipment
         {
             // "catenary_object" and its derivaties require "system" property to be initialised,
             // which precludes doing loading inside constructor
-            AssetBundle catenary = AssetBundle.LoadFromFile(Path.Combine(system._file_path, "catenary"))
-                ?? throw new FileNotFoundException("Not found " + Path.Combine(system._file_path, "catenary"));
-            _system._loaded_bundles.Add(catenary);
-            foreach (string asset_name in catenary.GetAllAssetNames())
+            if (!_bundle_path_added)
             {
-                string lowercase_name = asset_name.ToLower();
-                if (lowercase_name.EndsWith(".json"))
-                {
-                    int location_index = lowercase_name.IndexOf("scenery_");
-                    if (location_index < 0)
-                        continue;
-                    location_index        += "scenery_".Length;
-                    int location_end_index = asset_name.Length - ".json".Length;
-                    if (location_index < location_end_index)
-                        _system.load_scenery_from_bundle(catenary, asset_name.Substring(location_index, location_end_index - location_index));
-                }
+                _bundle_path_added = true;
+                for (int default_bundle_index = 0; default_bundle_index < default_catenary_bundles; ++default_bundle_index)
+                    _catenary_bundles[default_bundle_index] = Path.Combine(_system._file_path, _catenary_bundles[default_bundle_index]);
+            }
+            _system.load_scenery_bundle(_catenary_bundles[0], _catenary_bundle_suffixes[0]);
+            if (Type.GetType("Interchanges.Main, Interchanges", throwOnError: false) != null)
+                _system.load_scenery_bundle(_catenary_bundles[1], _catenary_bundle_suffixes[1]);
+            for (int current_bundle_index  = _catenary_bundles.Count - 1; 
+                     current_bundle_index >= default_catenary_bundles;
+                   --current_bundle_index)
+            {
+                _system.load_scenery_bundle(_catenary_bundles[current_bundle_index], _catenary_bundle_suffixes[current_bundle_index]);
             }
 #if DEBUG        
             _system.load_scenery_from_file();   
