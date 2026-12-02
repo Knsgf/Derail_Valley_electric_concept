@@ -104,7 +104,7 @@ internal class electricity_meter
     
     const string ownership_controller_type_name = "LocoOwnership.OwnershipHandler.LocoOwnershipController, LocoOwnership";
     private static Type? _ownership_controller_type         = null;
-    private static bool  _ownership_controller_type_queried = false;
+    private static bool  _ownership_controller_type_queried = false, _contracts_queried = false, _contracts_present = false;
 
     private readonly TrainCar   _unit;
     private readonly unit_A_sim _unit_A;
@@ -130,9 +130,19 @@ internal class electricity_meter
         return _ownership_controller_type != null && vehicle.gameObject.GetComponent(_ownership_controller_type) != null;
     }
 
+    private static bool is_player_spawned(TrainCar vehicle)
+    {
+        if (!_contracts_queried)
+        {
+            _contracts_queried = true;
+            _contracts_present = Type.GetType("Contracts.Mod.Main, Contracts", throwOnError: false) != null;
+        }
+        return !_contracts_present && vehicle.playerSpawnedCar;
+    }
+
     private static void add_new_tracker(TrainCar? vehicle, SimulatedCarDebtTracker? company_tracker)
     {
-        if (vehicle == null || vehicle.playerSpawnedCar)
+        if (vehicle == null || is_player_spawned(vehicle))
             return;
         (bool is_WE, bool is_unit_A) = car_spawn_handler.is_unit_WE(vehicle);
         if (!is_WE || !is_unit_A)
