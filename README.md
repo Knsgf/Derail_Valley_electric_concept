@@ -6,11 +6,12 @@ This is an experimental heavy freight electric locomotive mod for Derail Valley.
 2. Install [Custom Car Loader](https://www.nexusmods.com/derailvalley/mods/324) (CCL) and its prerequisites,
 3. Uninstall the following mods, if they're present: **WE6-981** and **WE6SIM**,
 4. Drag and drop [Catenary-DC.zip](https://github.com/Knsgf/Derail_Valley_electric_concept/releases/download/v2.9.1/Catenary-DC.zip) into mod manager. This file contains overhead catenary, required for electric vehicles to run,
-5. There are two versions of the locomotive, one requires buying a licence in game and the other is usable immediately without a licence. Choose either:
+5. Install [CatenaryForCCL.zip](https://github.com/Knsgf/CCL-OCS/releases/download/v1.2.0/CatenaryForCCL.zip), which includes support for electric locomotives made by other authors,
+6. (Optional) There are two versions of the locomotive, one requires buying a licence in game and the other is usable immediately without a licence. Choose either:
     * [2WE3CCL.zip](https://github.com/Knsgf/Derail_Valley_electric_concept/releases/download/v2.9.1/2WE3CCL.zip), which is no-licence version for sandbox mode or,
     * [2WE3CCL-licence.zip](https://github.com/Knsgf/Derail_Valley_electric_concept/releases/download/v2.9.1/2WE3CCL-licence.zip), whose licence costs $300k. Make sure to install [DV Custom Licences](https://github.com/WhistleWiz/dv-custom-licenses/releases) first.
     **NB!** Do not install both variations at the same time.
-6. It's strongly recommended to read the [operating manual](https://github.com/Knsgf/Derail_Valley_electric_concept/releases/download/v2.9.1/2WE3_manual.pdf). The control scheme and operation of the locomotive are different from vanilla diesel and battery electric.
+7. It's strongly recommended to read the [operating manual](https://github.com/Knsgf/Derail_Valley_electric_concept/releases/download/v2.9.1/2WE3_manual.pdf). The control scheme and operation of the locomotive are different from vanilla diesel and battery electric.
 
 ### Usage and spawning
 The locomotive is set to appear at HB, FF, SM, IME and CME. The parking sidings at SM and FF and the roundhouse at HB are unelectrified, so using another locomotive or the jogging mode is required there.
