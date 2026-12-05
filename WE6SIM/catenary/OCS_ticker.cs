@@ -1,6 +1,7 @@
 // Distributed under terms and conditions of CC0 licence. See LICENCE_CC0.txt for details.
 
 using UnityEngine;
+using electric_sim.utilities;
 
 namespace electric_sim.catenary;
 
@@ -33,8 +34,10 @@ public partial class overhead_equipment
         {
             if (_system != null)
             {
+                multiplayer.run_deferred_actions();
                 car_spawn_handler.simulate_all_units();
-                _system.simulate_all_substations_load();
+                if (!multiplayer.is_remote_client)
+                    _system.simulate_all_substations_load();
             }
         }
 
