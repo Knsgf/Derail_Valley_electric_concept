@@ -161,11 +161,23 @@ internal class unit_B_sim: electric_device
         _simulation = simulation;
         _control_AB1.ValueUpdatedInternally += MU_AB1_control;
         simulation.SimulationFlow.TickEvent += update_gauges_and_external_ports;
+        publish_pantograph_state();
     }
 
     private void pantographs_status()
     {
         toggle_port_signal(_control_BA1, (int) BA1_signals.pantograph_up, !_pantograph.stowed || !_pantograph.sidepan_stowed);
+        publish_pantograph_state();
+    }
+
+    // Clients animate pantographs from these bits
+    private void publish_pantograph_state()
+    {
+        bool pantograph_raised = !_pantograph.stowed, sidepan_deployed = !_pantograph.sidepan_stowed;
+        if (port_value_signal_active(_control_BA2.Value, (int) BA2_signals.unit_B_pantograph_raised) != pantograph_raised)
+            toggle_port_signal(_control_BA2, (int) BA2_signals.unit_B_pantograph_raised, pantograph_raised);
+        if (port_value_signal_active(_control_BA2.Value, (int) BA2_signals.unit_B_sidepan_deployed) != sidepan_deployed)
+            toggle_port_signal(_control_BA2, (int) BA2_signals.unit_B_sidepan_deployed, sidepan_deployed);
     }
 
     private void synchronise_independent_brake(float raw_handle_position)
@@ -210,6 +222,11 @@ internal class unit_B_sim: electric_device
 
     private async void main_breaker_trip_relay(bool remain_on)
     {
+        if (multiplayer.processing_packet)
+        {
+            multiplayer.defer(() => main_breaker_trip_relay(remain_on));
+            return;
+        }
         Main.log($"TRS {remain_on} {_main_breaker.State} {_motor_breaker.State}");
         log_stack.print();
         if (remain_on || port_value_signal_active(_control_AB1.Value, (int) BA1_signals.breaker_trip))

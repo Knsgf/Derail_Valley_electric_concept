@@ -151,6 +151,11 @@ internal partial class unit_A_sim
 
         private void trip_on_external_trigger(bool remain_on)
         {
+            if (multiplayer.processing_packet)
+            {
+                multiplayer.defer(() => trip_on_external_trigger(remain_on));
+                return;
+            }
             if (!remain_on)
             {
                 Main.log("Trip ext.");
