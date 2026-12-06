@@ -7231,5 +7231,57 @@
     "z": 5888409,
     "y": 122.091171,
     "wire_type": "trolley"
+  },
+  {
+    "$type": "electric_sim.catenary.overhead_equipment+miscellaneous_object, electric_sim",
+    "template_name": "Signs/DropPantographsWarning",
+    "orientation": {
+      "x": 0.0,
+      "y": 0.9031786,
+      "z": 0.0,
+      "w": -0.429265052
+    },
+    "x": 4124371,
+    "z": 6021406,
+    "y": 122.666695
+  },
+  {
+    "$type": "electric_sim.catenary.overhead_equipment+miscellaneous_object, electric_sim",
+    "template_name": "Signs/DropPantographsOtherSide",
+    "orientation": {
+      "x": 0.0,
+      "y": 0.5003173,
+      "z": 0.0,
+      "w": 0.865842164
+    },
+    "x": 4381791,
+    "z": 6212259,
+    "y": 122.5119
+  },
+  {
+    "$type": "electric_sim.catenary.overhead_equipment+miscellaneous_object, electric_sim",
+    "template_name": "Signs/RaisePantographs",
+    "orientation": {
+      "x": 0.0,
+      "y": 0.5003173,
+      "z": 0.0,
+      "w": 0.865842164
+    },
+    "x": 4381791,
+    "z": 6212259,
+    "y": 122.5119
+  },
+  {
+    "$type": "electric_sim.catenary.overhead_equipment+miscellaneous_object, electric_sim",
+    "template_name": "Signs/NeutralEndLowVoltage",
+    "orientation": {
+      "x": 0.0,
+      "y": 0.5003173,
+      "z": 0.0,
+      "w": 0.865842164
+    },
+    "x": 4381791,
+    "z": 6212259,
+    "y": 123.2119
   }
 ]
