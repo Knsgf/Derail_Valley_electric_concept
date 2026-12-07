@@ -3837,9 +3837,9 @@
     "$type": "electric_sim.catenary.overhead_equipment+pole, electric_sim",
     "orientation": {
       "x": 0.0,
-      "y": 0.906043947,
+      "y": -0.4231836,
       "z": 0.0,
-      "w": 0.4231836
+      "w": 0.906043947
     },
     "x": 11615498,
     "z": 13854803,
@@ -4305,9 +4305,9 @@
     "$type": "electric_sim.catenary.overhead_equipment+pole, electric_sim",
     "orientation": {
       "x": 0.0,
-      "y": 0.972073138,
+      "y": -0.234678268,
       "z": 0.0,
-      "w": 0.234678268
+      "w": 0.972073138
     },
     "x": 11763576,
     "z": 13355131,
@@ -4323,9 +4323,9 @@
     "$type": "electric_sim.catenary.overhead_equipment+pole, electric_sim",
     "orientation": {
       "x": 0.0,
-      "y": 0.9842984,
+      "y": -0.176512688,
       "z": 0.0,
-      "w": 0.176512688
+      "w": 0.9842984
     },
     "x": 11771094,
     "z": 13335982,
@@ -4341,9 +4341,9 @@
     "$type": "electric_sim.catenary.overhead_equipment+pole, electric_sim",
     "orientation": {
       "x": 0.0,
-      "y": 0.993619442,
+      "y": -0.1127848,
       "z": 0.0,
-      "w": 0.1127848
+      "w": 0.993619442
     },
     "x": 11775559,
     "z": 13317820,
@@ -4377,9 +4377,9 @@
     "$type": "electric_sim.catenary.overhead_equipment+pole, electric_sim",
     "orientation": {
       "x": 0.0,
-      "y": 0.9999973,
+      "y": 0.00231596362,
       "z": 0.0,
-      "w": -0.00231596362
+      "w": 0.9999973
     },
     "x": 11777465,
     "z": 13285736,
@@ -4647,9 +4647,9 @@
     "$type": "electric_sim.catenary.overhead_equipment+pole, electric_sim",
     "orientation": {
       "x": 0.0,
-      "y": 0.893047,
+      "y": 0.44996345,
       "z": 0.0,
-      "w": -0.44996345
+      "w": 0.893047
     },
     "x": 11506835,
     "z": 12896654,
@@ -4665,9 +4665,9 @@
     "$type": "electric_sim.catenary.overhead_equipment+pole, electric_sim",
     "orientation": {
       "x": 0.0,
-      "y": -0.862152755,
+      "y": 0.5066484,
       "z": 0.0,
-      "w": 0.5066484
+      "w": 0.862152755
     },
     "x": 11490740,
     "z": 12887343,
@@ -4683,9 +4683,9 @@
     "$type": "electric_sim.catenary.overhead_equipment+pole, electric_sim",
     "orientation": {
       "x": 0.0,
-      "y": -0.823385537,
+      "y": 0.5674824,
       "z": 0.0,
-      "w": 0.5674824
+      "w": 0.823385537
     },
     "x": 11474758,
     "z": 12881025,
@@ -4701,9 +4701,9 @@
     "$type": "electric_sim.catenary.overhead_equipment+pole, electric_sim",
     "orientation": {
       "x": 0.0,
-      "y": -0.776346743,
+      "y": 0.6303061,
       "z": 0.0,
-      "w": 0.6303061
+      "w": 0.776346743
     },
     "x": 11459511,
     "z": 12877736,
@@ -4719,9 +4719,9 @@
     "$type": "electric_sim.catenary.overhead_equipment+pole, electric_sim",
     "orientation": {
       "x": 0.0,
-      "y": -0.7245816,
+      "y": 0.689189,
       "z": 0.0,
-      "w": 0.689189
+      "w": 0.7245816
     },
     "x": 11444055,
     "z": 12876906,
@@ -4737,9 +4737,9 @@
     "$type": "electric_sim.catenary.overhead_equipment+pole, electric_sim",
     "orientation": {
       "x": 0.0,
-      "y": -0.6714009,
+      "y": 0.7410944,
       "z": 0.0,
-      "w": 0.7410944
+      "w": 0.6714009
     },
     "x": 11427593,
     "z": 12878404,
@@ -4755,9 +4755,9 @@
     "$type": "electric_sim.catenary.overhead_equipment+pole, electric_sim",
     "orientation": {
       "x": 0.0,
-      "y": -0.623598158,
+      "y": 0.7817451,
       "z": 0.0,
-      "w": 0.7817451
+      "w": 0.623598158
     },
     "x": 11408498,
     "z": 12882360,
@@ -9760,7 +9760,7 @@
   {
     "$type": "electric_sim.catenary.overhead_equipment+cantilever, electric_sim",
     "cantilever_type": "Inner",
-    "steady_arm_type": "tunnel",
+    "steady_arm_type": "intermediate",
     "orientation": {
       "x": 0.0,
       "y": 0.776761353,
@@ -9792,7 +9792,7 @@
   {
     "$type": "electric_sim.catenary.overhead_equipment+cantilever, electric_sim",
     "cantilever_type": "Inner",
-    "steady_arm_type": "tunnel",
+    "steady_arm_type": "intermediate",
     "orientation": {
       "x": 0.0,
       "y": 0.857310951,

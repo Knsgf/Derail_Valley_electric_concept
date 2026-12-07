@@ -10,6 +10,7 @@
     "x": 14305576,
     "z": 14099236,
     "y": 241.371887,
+    "kind": "default",
     "pole_type": "Bridge",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -27,6 +28,7 @@
     "x": 14321656,
     "z": 14117045,
     "y": 241.602081,
+    "kind": "default",
     "pole_type": "Bridge",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -44,6 +46,7 @@
     "x": 14340541,
     "z": 14134387,
     "y": 241.823,
+    "kind": "default",
     "pole_type": "Bridge",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -61,6 +64,7 @@
     "x": 14361438,
     "z": 14150249,
     "y": 242.154388,
+    "kind": "default",
     "pole_type": "Bridge",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -78,6 +82,7 @@
     "x": 14385125,
     "z": 14165163,
     "y": 242.456543,
+    "kind": "default",
     "pole_type": "Bridge",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -95,6 +100,7 @@
     "x": 14411452,
     "z": 14178851,
     "y": 242.833344,
+    "kind": "default",
     "pole_type": "Bridge",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -112,6 +118,7 @@
     "x": 14439339,
     "z": 14190660,
     "y": 243.2182,
+    "kind": "default",
     "pole_type": "Bridge",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -129,6 +136,7 @@
     "x": 14472195,
     "z": 14202053,
     "y": 243.5736,
+    "kind": "default",
     "pole_type": "Bridge",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -146,6 +154,7 @@
     "x": 14510901,
     "z": 14212839,
     "y": 244.064926,
+    "kind": "default",
     "pole_type": "Bridge",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -163,6 +172,7 @@
     "x": 14549936,
     "z": 14221702,
     "y": 244.462509,
+    "kind": "default",
     "pole_type": "Bridge",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -180,6 +190,7 @@
     "x": 14589511,
     "z": 14229286,
     "y": 244.855026,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -197,6 +208,7 @@
     "x": 14612004,
     "z": 14231227,
     "y": 245.019211,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -214,6 +226,7 @@
     "x": 14647595,
     "z": 14231372,
     "y": 245.065277,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -231,6 +244,7 @@
     "x": 14671645,
     "z": 14229266,
     "y": 245.136368,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -248,6 +262,7 @@
     "x": 14695907,
     "z": 14224841,
     "y": 245.2141,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -265,6 +280,7 @@
     "x": 14719647,
     "z": 14218010,
     "y": 245.308075,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -275,13 +291,14 @@
     "$type": "electric_sim.catenary.overhead_equipment+pole, electric_sim",
     "orientation": {
       "x": 0.0,
-      "y": 0.8340122,
+      "y": -0.5517461,
       "z": 0.0,
-      "w": 0.5517461
+      "w": 0.8340122
     },
     "x": 14742051,
     "z": 14209069,
     "y": 245.462631,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -292,13 +309,14 @@
     "$type": "electric_sim.catenary.overhead_equipment+pole, electric_sim",
     "orientation": {
       "x": 0.0,
-      "y": 0.860708058,
+      "y": -0.5090989,
       "z": 0.0,
-      "w": 0.5090989
+      "w": 0.860708058
     },
     "x": 14763371,
     "z": 14197972,
     "y": 245.523438,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -309,13 +327,14 @@
     "$type": "electric_sim.catenary.overhead_equipment+pole, electric_sim",
     "orientation": {
       "x": 0.0,
-      "y": 0.8851538,
+      "y": -0.465298563,
       "z": 0.0,
-      "w": 0.465298563
+      "w": 0.8851538
     },
     "x": 14783371,
     "z": 14184828,
     "y": 245.644287,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -326,13 +345,14 @@
     "$type": "electric_sim.catenary.overhead_equipment+pole, electric_sim",
     "orientation": {
       "x": 0.0,
-      "y": 0.908247948,
+      "y": -0.418432385,
       "z": 0.0,
-      "w": 0.418432385
+      "w": 0.908247948
     },
     "x": 14801299,
     "z": 14170120,
     "y": 245.873,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -343,13 +363,14 @@
     "$type": "electric_sim.catenary.overhead_equipment+pole, electric_sim",
     "orientation": {
       "x": 0.0,
-      "y": 0.928268,
+      "y": -0.371912,
       "z": 0.0,
-      "w": 0.371912
+      "w": 0.928268
     },
     "x": 14818117,
     "z": 14153232,
     "y": 246.064529,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -360,13 +381,14 @@
     "$type": "electric_sim.catenary.overhead_equipment+pole, electric_sim",
     "orientation": {
       "x": 0.0,
-      "y": 0.9461374,
+      "y": -0.323765218,
       "z": 0.0,
-      "w": 0.323765218
+      "w": 0.9461374
     },
     "x": 14832799,
     "z": 14135047,
     "y": 246.302155,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -377,13 +399,14 @@
     "$type": "electric_sim.catenary.overhead_equipment+pole, electric_sim",
     "orientation": {
       "x": 0.0,
-      "y": 0.96135515,
+      "y": -0.275311172,
       "z": 0.0,
-      "w": 0.275311172
+      "w": 0.96135515
     },
     "x": 14845777,
     "z": 14115093,
     "y": 246.444458,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -394,13 +417,14 @@
     "$type": "electric_sim.catenary.overhead_equipment+pole, electric_sim",
     "orientation": {
       "x": 0.0,
-      "y": 0.9747918,
+      "y": -0.223116547,
       "z": 0.0,
-      "w": 0.223116547
+      "w": 0.9747918
     },
     "x": 14855989,
     "z": 14094930,
     "y": 246.387253,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -411,13 +435,14 @@
     "$type": "electric_sim.catenary.overhead_equipment+pole, electric_sim",
     "orientation": {
       "x": 0.0,
-      "y": 0.9850771,
+      "y": -0.172113821,
       "z": 0.0,
-      "w": 0.172113821
+      "w": 0.9850771
     },
     "x": 14864266,
     "z": 14073358,
     "y": 246.137283,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -435,6 +460,7 @@
     "x": 14870259,
     "z": 14050761,
     "y": 245.602478,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -452,6 +478,7 @@
     "x": 14874388,
     "z": 14025841,
     "y": 244.682678,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -469,6 +496,7 @@
     "x": 14876527,
     "z": 13998506,
     "y": 243.668182,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -486,6 +514,7 @@
     "x": 14876494,
     "z": 13958168,
     "y": 242.265427,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -503,6 +532,7 @@
     "x": 14874462,
     "z": 13918095,
     "y": 240.8,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -520,6 +550,7 @@
     "x": 14873060,
     "z": 13878001,
     "y": 239.731369,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -537,6 +568,7 @@
     "x": 14873807,
     "z": 13837665,
     "y": 238.9748,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -554,6 +586,7 @@
     "x": 14875968,
     "z": 13804736,
     "y": 238.441711,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -571,6 +604,7 @@
     "x": 14879633,
     "z": 13764716,
     "y": 237.909561,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -588,6 +622,7 @@
     "x": 14883948,
     "z": 13724602,
     "y": 237.532715,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -605,6 +640,7 @@
     "x": 14888194,
     "z": 13684426,
     "y": 237.178986,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -622,6 +658,7 @@
     "x": 14891618,
     "z": 13644524,
     "y": 236.847122,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -639,6 +676,7 @@
     "x": 14893201,
     "z": 13614053,
     "y": 236.617523,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -656,6 +694,7 @@
     "x": 14893663,
     "z": 13574042,
     "y": 236.304932,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -673,6 +712,7 @@
     "x": 14891831,
     "z": 13539964,
     "y": 235.957855,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -690,6 +730,7 @@
     "x": 14887649,
     "z": 13505846,
     "y": 235.539169,
+    "kind": "default",
     "pole_type": "Bridge",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -707,6 +748,7 @@
     "x": 14880716,
     "z": 13470106,
     "y": 235.129013,
+    "kind": "default",
     "pole_type": "Bridge",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -724,6 +766,7 @@
     "x": 14871080,
     "z": 13430960,
     "y": 234.7367,
+    "kind": "default",
     "pole_type": "Bridge",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -741,6 +784,7 @@
     "x": 14860534,
     "z": 13392249,
     "y": 234.183792,
+    "kind": "default",
     "pole_type": "Bridge",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -758,6 +802,7 @@
     "x": 14850062,
     "z": 13353403,
     "y": 233.600891,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -775,6 +820,7 @@
     "x": 14841010,
     "z": 13314026,
     "y": 232.8793,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -792,6 +838,7 @@
     "x": 14835643,
     "z": 13280807,
     "y": 232.276947,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -809,6 +856,7 @@
     "x": 14833232,
     "z": 13250222,
     "y": 231.738846,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -826,6 +874,7 @@
     "x": 14833765,
     "z": 13215291,
     "y": 231.192947,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -843,6 +892,7 @@
     "x": 14836938,
     "z": 13181447,
     "y": 230.612747,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -860,6 +910,7 @@
     "x": 14842679,
     "z": 13146375,
     "y": 230.068039,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -877,6 +928,7 @@
     "x": 14851325,
     "z": 13107067,
     "y": 229.352356,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -894,6 +946,7 @@
     "x": 14861662,
     "z": 13068066,
     "y": 228.661087,
+    "kind": "default",
     "pole_type": "Bridge",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -911,6 +964,7 @@
     "x": 14872893,
     "z": 13029539,
     "y": 227.944168,
+    "kind": "default",
     "pole_type": "Bridge",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -928,6 +982,7 @@
     "x": 14884674,
     "z": 12991236,
     "y": 227.239655,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -945,6 +1000,7 @@
     "x": 14896684,
     "z": 12952818,
     "y": 226.544861,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -962,6 +1018,7 @@
     "x": 14908608,
     "z": 12914171,
     "y": 225.857773,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -979,6 +1036,7 @@
     "x": 14919927,
     "z": 12875568,
     "y": 225.253754,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -996,6 +1054,7 @@
     "x": 14930331,
     "z": 12836837,
     "y": 224.528809,
+    "kind": "default",
     "pole_type": "Bridge",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -1013,6 +1072,7 @@
     "x": 14939068,
     "z": 12797765,
     "y": 223.94545,
+    "kind": "default",
     "pole_type": "Bridge",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -1030,6 +1090,7 @@
     "x": 14944340,
     "z": 12763205,
     "y": 223.349075,
+    "kind": "default",
     "pole_type": "Bridge",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -1047,6 +1108,7 @@
     "x": 14946234,
     "z": 12734400,
     "y": 222.870789,
+    "kind": "default",
     "pole_type": "Bridge",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -1064,6 +1126,7 @@
     "x": 14945557,
     "z": 12708328,
     "y": 222.379913,
+    "kind": "default",
     "pole_type": "Bridge",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -1081,6 +1144,7 @@
     "x": 14942535,
     "z": 12684338,
     "y": 221.928528,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -1098,6 +1162,7 @@
     "x": 14935763,
     "z": 12652548,
     "y": 221.241425,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -1115,6 +1180,7 @@
     "x": 14928680,
     "z": 12615810,
     "y": 220.390442,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -1132,6 +1198,7 @@
     "x": 14927308,
     "z": 12594328,
     "y": 219.915527,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -1149,6 +1216,7 @@
     "x": 14928748,
     "z": 12576122,
     "y": 219.472458,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -1166,6 +1234,7 @@
     "x": 14932608,
     "z": 12557345,
     "y": 219.08905,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -1183,6 +1252,7 @@
     "x": 14938978,
     "z": 12538634,
     "y": 218.606445,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -1200,6 +1270,7 @@
     "x": 14947981,
     "z": 12519563,
     "y": 218.182053,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -1217,6 +1288,7 @@
     "x": 14959650,
     "z": 12500321,
     "y": 217.680191,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -1234,6 +1306,7 @@
     "x": 14974557,
     "z": 12480424,
     "y": 217.153732,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -1251,6 +1324,7 @@
     "x": 14992572,
     "z": 12460473,
     "y": 216.488174,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -1268,6 +1342,7 @@
     "x": 15017713,
     "z": 12436416,
     "y": 215.644592,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -1285,6 +1360,7 @@
     "x": 15048196,
     "z": 12410017,
     "y": 214.823578,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -1302,6 +1378,7 @@
     "x": 15078754,
     "z": 12383674,
     "y": 214.130127,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -1319,6 +1396,7 @@
     "x": 15108602,
     "z": 12356777,
     "y": 213.527328,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -1336,6 +1414,7 @@
     "x": 15137820,
     "z": 12329296,
     "y": 213.019638,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -1353,6 +1432,7 @@
     "x": 15166544,
     "z": 12300974,
     "y": 212.6468,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -1370,6 +1450,7 @@
     "x": 15194403,
     "z": 12272258,
     "y": 212.231155,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -1387,6 +1468,7 @@
     "x": 15221891,
     "z": 12242699,
     "y": 211.882736,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -1404,6 +1486,7 @@
     "x": 15248690,
     "z": 12212743,
     "y": 211.615982,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -1421,6 +1504,7 @@
     "x": 15274816,
     "z": 12182147,
     "y": 211.390228,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -1438,6 +1522,7 @@
     "x": 15300543,
     "z": 12151405,
     "y": 211.209747,
+    "kind": "default",
     "pole_type": "Bridge",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -1455,6 +1540,7 @@
     "x": 15325810,
     "z": 12120105,
     "y": 210.606552,
+    "kind": "default",
     "pole_type": "Bridge",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -1472,6 +1558,7 @@
     "x": 15350385,
     "z": 12088350,
     "y": 209.884857,
+    "kind": "default",
     "pole_type": "Bridge",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -1489,6 +1576,7 @@
     "x": 15374442,
     "z": 12055991,
     "y": 209.031265,
+    "kind": "default",
     "pole_type": "Bridge",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -1506,6 +1594,7 @@
     "x": 15397690,
     "z": 12023168,
     "y": 208.159271,
+    "kind": "default",
     "pole_type": "Bridge",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -1523,6 +1612,7 @@
     "x": 15420210,
     "z": 11989961,
     "y": 207.222977,
+    "kind": "default",
     "pole_type": "Bridge",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -1540,6 +1630,7 @@
     "x": 15442048,
     "z": 11956275,
     "y": 206.312759,
+    "kind": "default",
     "pole_type": "Bridge",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -1557,6 +1648,7 @@
     "x": 15463100,
     "z": 11922167,
     "y": 205.482452,
+    "kind": "default",
     "pole_type": "Bridge",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -1574,6 +1666,7 @@
     "x": 15483342,
     "z": 11887666,
     "y": 204.843811,
+    "kind": "default",
     "pole_type": "Bridge",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -1591,6 +1684,7 @@
     "x": 15502888,
     "z": 11852609,
     "y": 204.490753,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -1608,6 +1702,7 @@
     "x": 15521736,
     "z": 11817232,
     "y": 204.411362,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -1625,6 +1720,7 @@
     "x": 15536447,
     "z": 11786068,
     "y": 204.418121,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -1642,6 +1738,7 @@
     "x": 15551362,
     "z": 11750135,
     "y": 204.4491,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": false,
     "cantilever_on_far_side": false,
@@ -2019,7 +2116,7 @@
   {
     "$type": "electric_sim.catenary.overhead_equipment+cantilever, electric_sim",
     "cantilever_type": "Inner",
-    "steady_arm_type": "cantilever",
+    "steady_arm_type": "intermediate",
     "orientation": {
       "x": 0.0,
       "y": 0.945435,
@@ -2051,7 +2148,7 @@
   {
     "$type": "electric_sim.catenary.overhead_equipment+cantilever, electric_sim",
     "cantilever_type": "Inner",
-    "steady_arm_type": "cantilever",
+    "steady_arm_type": "intermediate",
     "orientation": {
       "x": 0.0,
       "y": 0.9739279,
@@ -2083,7 +2180,7 @@
   {
     "$type": "electric_sim.catenary.overhead_equipment+cantilever, electric_sim",
     "cantilever_type": "Inner",
-    "steady_arm_type": "cantilever",
+    "steady_arm_type": "intermediate",
     "orientation": {
       "x": 0.0,
       "y": 0.9939074,
@@ -2115,7 +2212,7 @@
   {
     "$type": "electric_sim.catenary.overhead_equipment+cantilever, electric_sim",
     "cantilever_type": "Inner",
-    "steady_arm_type": "cantilever",
+    "steady_arm_type": "intermediate",
     "orientation": {
       "x": 0.0,
       "y": 0.9997417,
@@ -2795,7 +2892,7 @@
     "x": 14992353,
     "z": 12460268,
     "y": 216.488174,
-    "wire_type": "plain_quad"
+    "wire_type": "middle_anchor_quad"
   },
   {
     "$type": "electric_sim.catenary.overhead_equipment+wire, electric_sim",
@@ -2811,7 +2908,7 @@
     "x": 14974321,
     "z": 12480239,
     "y": 217.153732,
-    "wire_type": "plain_quad"
+    "wire_type": "plain_half2_quad"
   },
   {
     "$type": "electric_sim.catenary.overhead_equipment+wire, electric_sim",
@@ -2827,7 +2924,7 @@
     "x": 14959397,
     "z": 12500160,
     "y": 217.680191,
-    "wire_type": "plain_quad"
+    "wire_type": "plain_half1_quad"
   },
   {
     "$type": "electric_sim.catenary.overhead_equipment+wire, electric_sim",
@@ -2843,7 +2940,7 @@
     "x": 14947712,
     "z": 12519430,
     "y": 218.182053,
-    "wire_type": "middle_anchor_quad"
+    "wire_type": "plain_half2_quad"
   },
   {
     "$type": "electric_sim.catenary.overhead_equipment+wire, electric_sim",
@@ -2859,7 +2956,7 @@
     "x": 14938695,
     "z": 12538533,
     "y": 218.606445,
-    "wire_type": "plain_quad"
+    "wire_type": "plain_half1_quad"
   },
   {
     "$type": "electric_sim.catenary.overhead_equipment+wire, electric_sim",
@@ -2875,7 +2972,7 @@
     "x": 14932315,
     "z": 12557279,
     "y": 219.08905,
-    "wire_type": "plain_quad"
+    "wire_type": "plain_half2_quad"
   },
   {
     "$type": "electric_sim.catenary.overhead_equipment+wire, electric_sim",
@@ -2891,7 +2988,7 @@
     "x": 14928449,
     "z": 12576094,
     "y": 219.472458,
-    "wire_type": "plain_quad"
+    "wire_type": "plain_half1_quad"
   },
   {
     "$type": "electric_sim.catenary.overhead_equipment+wire, electric_sim",
@@ -2907,7 +3004,7 @@
     "x": 14927008,
     "z": 12594342,
     "y": 219.915527,
-    "wire_type": "plain_quad"
+    "wire_type": "plain_half2_quad"
   },
   {
     "$type": "electric_sim.catenary.overhead_equipment+wire, electric_sim",
@@ -2923,7 +3020,7 @@
     "x": 14928384,
     "z": 12615857,
     "y": 220.390442,
-    "wire_type": "plain_quad"
+    "wire_type": "plain_half1_quad"
   },
   {
     "$type": "electric_sim.catenary.overhead_equipment+wire, electric_sim",
@@ -3237,6 +3334,7 @@
     "x": 14837149,
     "z": 13179479,
     "y": 230.587234,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -3270,6 +3368,7 @@
     "x": 14833760,
     "z": 13213850,
     "y": 231.179749,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -3662,13 +3761,13 @@
   },
   {
     "$type": "electric_sim.catenary.overhead_equipment+cantilever, electric_sim",
-    "cantilever_type": "Outer",
-    "steady_arm_type": "cantilever",
+    "cantilever_type": "Inner",
+    "steady_arm_type": "intermediate",
     "orientation": {
       "x": 0.0,
-      "y": 0.9850771,
+      "y": -0.172113821,
       "z": 0.0,
-      "w": 0.172113821
+      "w": 0.9850771
     },
     "x": 14864266,
     "z": 14073358,
@@ -3678,13 +3777,13 @@
   },
   {
     "$type": "electric_sim.catenary.overhead_equipment+cantilever, electric_sim",
-    "cantilever_type": "Outer",
+    "cantilever_type": "Inner",
     "steady_arm_type": "cantilever",
     "orientation": {
       "x": 0.0,
-      "y": 0.9747918,
+      "y": -0.223116547,
       "z": 0.0,
-      "w": 0.223116547
+      "w": 0.9747918
     },
     "x": 14855989,
     "z": 14094930,
@@ -3694,13 +3793,13 @@
   },
   {
     "$type": "electric_sim.catenary.overhead_equipment+cantilever, electric_sim",
-    "cantilever_type": "Outer",
-    "steady_arm_type": "cantilever",
+    "cantilever_type": "Inner",
+    "steady_arm_type": "intermediate",
     "orientation": {
       "x": 0.0,
-      "y": 0.96135515,
+      "y": -0.275311172,
       "z": 0.0,
-      "w": 0.275311172
+      "w": 0.96135515
     },
     "x": 14845777,
     "z": 14115093,
@@ -3710,13 +3809,13 @@
   },
   {
     "$type": "electric_sim.catenary.overhead_equipment+cantilever, electric_sim",
-    "cantilever_type": "Outer",
+    "cantilever_type": "Inner",
     "steady_arm_type": "cantilever",
     "orientation": {
       "x": 0.0,
-      "y": 0.9461374,
+      "y": -0.323765218,
       "z": 0.0,
-      "w": 0.323765218
+      "w": 0.9461374
     },
     "x": 14832799,
     "z": 14135047,
@@ -3726,13 +3825,13 @@
   },
   {
     "$type": "electric_sim.catenary.overhead_equipment+cantilever, electric_sim",
-    "cantilever_type": "Outer",
-    "steady_arm_type": "cantilever",
+    "cantilever_type": "Inner",
+    "steady_arm_type": "intermediate",
     "orientation": {
       "x": 0.0,
-      "y": 0.928268,
+      "y": -0.371912,
       "z": 0.0,
-      "w": 0.371912
+      "w": 0.928268
     },
     "x": 14818117,
     "z": 14153232,
@@ -3742,13 +3841,13 @@
   },
   {
     "$type": "electric_sim.catenary.overhead_equipment+cantilever, electric_sim",
-    "cantilever_type": "Outer",
+    "cantilever_type": "Inner",
     "steady_arm_type": "cantilever",
     "orientation": {
       "x": 0.0,
-      "y": 0.908247948,
+      "y": -0.418432385,
       "z": 0.0,
-      "w": 0.418432385
+      "w": 0.908247948
     },
     "x": 14801299,
     "z": 14170120,
@@ -3758,13 +3857,13 @@
   },
   {
     "$type": "electric_sim.catenary.overhead_equipment+cantilever, electric_sim",
-    "cantilever_type": "Outer",
-    "steady_arm_type": "cantilever",
+    "cantilever_type": "Inner",
+    "steady_arm_type": "intermediate",
     "orientation": {
       "x": 0.0,
-      "y": 0.8851538,
+      "y": -0.465298563,
       "z": 0.0,
-      "w": 0.465298563
+      "w": 0.8851538
     },
     "x": 14783371,
     "z": 14184828,
@@ -3774,13 +3873,13 @@
   },
   {
     "$type": "electric_sim.catenary.overhead_equipment+cantilever, electric_sim",
-    "cantilever_type": "Outer",
+    "cantilever_type": "Inner",
     "steady_arm_type": "cantilever",
     "orientation": {
       "x": 0.0,
-      "y": 0.860708058,
+      "y": -0.5090989,
       "z": 0.0,
-      "w": 0.5090989
+      "w": 0.860708058
     },
     "x": 14763371,
     "z": 14197972,
@@ -3790,13 +3889,13 @@
   },
   {
     "$type": "electric_sim.catenary.overhead_equipment+cantilever, electric_sim",
-    "cantilever_type": "Outer",
-    "steady_arm_type": "cantilever",
+    "cantilever_type": "Inner",
+    "steady_arm_type": "intermediate",
     "orientation": {
       "x": 0.0,
-      "y": 0.8340122,
+      "y": -0.5517461,
       "z": 0.0,
-      "w": 0.5517461
+      "w": 0.8340122
     },
     "x": 14742051,
     "z": 14209069,
@@ -4046,13 +4145,13 @@
   },
   {
     "$type": "electric_sim.catenary.overhead_equipment+cantilever, electric_sim",
-    "cantilever_type": "Outer",
-    "steady_arm_type": "tunnel",
+    "cantilever_type": "Inner",
+    "steady_arm_type": "intermediate",
     "orientation": {
       "x": 0.0,
-      "y": 0.320248842,
+      "y": -0.947333455,
       "z": 0.0,
-      "w": 0.947333455
+      "w": 0.320248842
     },
     "x": 14305576,
     "z": 14099236,
@@ -4071,6 +4170,7 @@
     "x": 14292304,
     "z": 14080599,
     "y": 241.395264,
+    "kind": "default",
     "pole_type": "Ground",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -4088,6 +4188,7 @@
     "x": 14269311,
     "z": 14047851,
     "y": 241.42363,
+    "kind": "default",
     "pole_type": "Bridge",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -4105,6 +4206,7 @@
     "x": 14244855,
     "z": 14016105,
     "y": 240.811417,
+    "kind": "default",
     "pole_type": "Bridge",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -4122,6 +4224,7 @@
     "x": 14220828,
     "z": 13984111,
     "y": 239.909637,
+    "kind": "default",
     "pole_type": "Bridge",
     "cantilever_on_near_side": true,
     "cantilever_on_far_side": false,
@@ -4603,7 +4706,7 @@
     "x": 14870550,
     "z": 14050833,
     "y": 245.602478,
-    "wire_type": "plain_quad"
+    "wire_type": "middle_anchor_quad"
   },
   {
     "$type": "electric_sim.catenary.overhead_equipment+wire, electric_sim",
@@ -4619,7 +4722,7 @@
     "x": 14864548,
     "z": 14073460,
     "y": 246.137283,
-    "wire_type": "plain_quad"
+    "wire_type": "plain_half2_quad"
   },
   {
     "$type": "electric_sim.catenary.overhead_equipment+wire, electric_sim",
@@ -4635,7 +4738,7 @@
     "x": 14856259,
     "z": 14095060,
     "y": 246.387253,
-    "wire_type": "plain_quad"
+    "wire_type": "plain_half1_quad"
   },
   {
     "$type": "electric_sim.catenary.overhead_equipment+wire, electric_sim",
@@ -4651,7 +4754,7 @@
     "x": 14846032,
     "z": 14115252,
     "y": 246.444458,
-    "wire_type": "plain_quad"
+    "wire_type": "plain_half2_quad"
   },
   {
     "$type": "electric_sim.catenary.overhead_equipment+wire, electric_sim",
@@ -4667,7 +4770,7 @@
     "x": 14833036,
     "z": 14135231,
     "y": 246.302155,
-    "wire_type": "middle_anchor_quad"
+    "wire_type": "plain_half1_quad"
   },
   {
     "$type": "electric_sim.catenary.overhead_equipment+wire, electric_sim",
@@ -4683,7 +4786,7 @@
     "x": 14818334,
     "z": 14153439,
     "y": 246.064529,
-    "wire_type": "plain_quad"
+    "wire_type": "plain_half2_quad"
   },
   {
     "$type": "electric_sim.catenary.overhead_equipment+wire, electric_sim",
@@ -4699,7 +4802,7 @@
     "x": 14801494,
     "z": 14170348,
     "y": 245.873,
-    "wire_type": "plain_quad"
+    "wire_type": "plain_half1_quad"
   },
   {
     "$type": "electric_sim.catenary.overhead_equipment+wire, electric_sim",
@@ -4715,7 +4818,7 @@
     "x": 14783541,
     "z": 14185075,
     "y": 245.644287,
-    "wire_type": "plain_quad"
+    "wire_type": "plain_half2_quad"
   },
   {
     "$type": "electric_sim.catenary.overhead_equipment+wire, electric_sim",
@@ -4731,7 +4834,7 @@
     "x": 14763515,
     "z": 14198235,
     "y": 245.523438,
-    "wire_type": "plain_quad"
+    "wire_type": "plain_half1_quad"
   },
   {
     "$type": "electric_sim.catenary.overhead_equipment+wire, electric_sim",
@@ -4747,7 +4850,7 @@
     "x": 14742168,
     "z": 14209345,
     "y": 245.462631,
-    "wire_type": "plain_quad"
+    "wire_type": "plain_half2_quad"
   },
   {
     "$type": "electric_sim.catenary.overhead_equipment+wire, electric_sim",
@@ -4763,7 +4866,7 @@
     "x": 14719736,
     "z": 14218296,
     "y": 245.308075,
-    "wire_type": "plain_quad"
+    "wire_type": "plain_half1_quad"
   },
   {
     "$type": "electric_sim.catenary.overhead_equipment+wire, electric_sim",
@@ -5003,7 +5106,7 @@
     "x": 14305338,
     "z": 14099418,
     "y": 241.371887,
-    "wire_type": "plain_quad"
+    "wire_type": "plain_half2_quad"
   },
   {
     "$type": "electric_sim.catenary.overhead_equipment+wire, electric_sim",
@@ -5019,7 +5122,7 @@
     "x": 14292552,
     "z": 14080430,
     "y": 241.395264,
-    "wire_type": "plain_quad"
+    "wire_type": "plain_half1_quad"
   },
   {
     "$type": "electric_sim.catenary.overhead_equipment+wire, electric_sim",
