@@ -79,9 +79,9 @@
 		<PackageReference Include="UnityModManager" Version="0.27.2" />
 	</ItemGroup>
 
-	<!-- Multiplayer API -->
+	<!-- Multiplayer mod integration, the only project referencing the Multiplayer API -->
 	<ItemGroup>
-		<PackageReference Include="DVMultiplayerAPI" Version="1.1.0" PrivateAssets="all" ExcludeAssets="runtime" />
+		<InternalsVisibleTo Include="electric_sim.Multiplayer" />
 	</ItemGroup>
 
 	<!-- Null Checking -->

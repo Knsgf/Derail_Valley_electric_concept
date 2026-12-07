@@ -37,7 +37,10 @@ public partial class overhead_equipment
                 multiplayer.run_deferred_actions();
                 car_spawn_handler.simulate_all_units();
                 if (!multiplayer.is_remote_client)
+                {
                     _system.simulate_all_substations_load();
+                    _system.publish_substation_states();
+                }
             }
         }
 
