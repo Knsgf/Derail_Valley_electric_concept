@@ -35,7 +35,7 @@ internal class pantograph: electric_device
     private static readonly Quaternion _sidepan_pivot_deployed_orientation = Quaternion.AngleAxis(90.0f  , Vector3.up   );
     private static readonly Quaternion   _sidepan_arm_deployed_orientation = Quaternion.AngleAxis(15.456f, Vector3.right);
 
-    private readonly roof_busbar _roof_bus;
+    private readonly roof_busbar? _roof_bus;
 
     [pantograph_part(pantograph_tag)]
     private Transform _base; 
@@ -144,7 +144,7 @@ internal class pantograph: electric_device
             assign_part(tagged_anchors, current_part);
     }
 
-    public pantograph(GameObject unit, roof_busbar roof_bus, Fuse electric_supply, Fuse air_supply, Fuse main_breaker,
+    public pantograph(GameObject unit, roof_busbar? roof_bus, Fuse electric_supply, Fuse air_supply, Fuse main_breaker,
         Dictionary<string, Port> ports): base("pantograph", electric_supply, air_supply)
     {
         _roof_bus = roof_bus;
@@ -315,18 +315,18 @@ internal class pantograph: electric_device
     public void simulate(float delta_time, float load_current)
     {
         check_if_disposed();
+        roof_busbar roof_bus = _roof_bus ?? throw new InvalidOperationException("Pantograph without roof busbar cannot be simulated");
 
 #if DEBUG
         if (infinite_power)
         {
-            if (_roof_bus.pantograph_voltage != 1500.0f)
-                _roof_bus.pantograph_voltage = 1500.0f;
+            if (roof_bus.pantograph_voltage != 1500.0f)
+                roof_bus.pantograph_voltage = 1500.0f;
             return;
         }
 #endif
 
-        bool        raised   = false;
-        roof_busbar roof_bus = _roof_bus;
+        bool raised = false;
         if (roof_bus.halved_current)
             load_current /= 2.0f;
         bool stow = _stowed || !is_powered;
@@ -439,6 +439,38 @@ internal class pantograph: electric_device
         check_if_disposed();
         _sidepan_stowed = stowed || _arcing_damage.Value > 0.0f;
         sidepan_toggled?.Invoke();
+    }
+
+    // Multiplayer client: movement only, commanded by the host via MU signals
+    public void simulate_visuals(float delta_time, bool raised, bool sidepan_deployed)
+    {
+        check_if_disposed();
+
+        _stowed         = !raised;
+        _sidepan_stowed = !sidepan_deployed;
+        bool stow = _stowed || !is_powered;
+        if (stow && _remaining_time_till_drop <= 0.0f)
+            _target_height = _initial_head_height;
+        else
+        {
+            if (stow)
+                _remaining_time_till_drop -= delta_time;
+            else
+                _remaining_time_till_drop = drop_delay;
+            (float? wire_height, float _)
+                = overhead_equipment.system.relative_wire_height_and_voltage(_unit.transform, _base, _contact_strip_end1, _contact_strip_end2, 0.0f);
+            _target_height = wire_height ?? maximum_head_height;
+        }
+        move(delta_time);
+
+        if (_side_pivot_relative_position >= 1.0f && _side_arm_relative_position >= 1.0f)
+        {
+            if (_sidepan_stowed)
+                _remaining_time_till_retract -= delta_time;
+            else
+                _remaining_time_till_retract = drop_delay;
+        }
+        sidepan_move(delta_time);
     }
 
     public void update_external_ports()

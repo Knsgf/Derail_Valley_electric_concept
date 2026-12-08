@@ -48,6 +48,19 @@ public partial class overhead_equipment
                 _voltage_regulation = Mathf.Max(0.0f, (supply_voltage - 1300.0f) / maximum_load);
         }
 
+        [JsonIgnore]
+        public float voltage => _current_voltage;
+        [JsonIgnore]
+        public float load    => _current_load;
+
+        // Multiplayer clients don't simulate substations and use the host's state instead
+        public void apply_remote_state(float voltage, float load)
+        {
+            _current_voltage = voltage;
+            _current_load    = load;
+            _new_load        = 0.0f;
+        }
+
         public float wire_voltage(int wire_x, int wire_z, float wire_y, float load_current, float wire_1m_resistance)
         {
             int   x_offset = x - wire_x, z_offset = z - wire_z;

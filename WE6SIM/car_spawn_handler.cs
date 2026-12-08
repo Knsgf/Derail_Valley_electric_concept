@@ -12,8 +12,10 @@ using DV.ThingTypes;
 using LocoSim.Implementations;
 
 using electric_sim.catenary;
+using electric_sim.client;
 using electric_sim.unit_A;
 using electric_sim.unit_B;
+using electric_sim.utilities;
 
 #if DEBUG
 using electric_sim.catenary_editor;
@@ -35,6 +37,7 @@ internal static class car_spawn_handler
 
     private static readonly Dictionary<TrainCar, unit_A_sim> _all_A_units = [];
     private static readonly Dictionary<TrainCar, unit_B_sim> _all_B_units = [];
+    private static readonly Dictionary<TrainCar, remote_unit> _all_remote_units = [];
 
 #if DEBUG
     private static TrainCar?     _mow_vehicle = null;
@@ -152,7 +155,13 @@ internal static class car_spawn_handler
 
         //if (vehicle.gameObject != null)
         //	print_hierarchy(vehicle.gameObject);
-        if (is_unit_A)
+        if (multiplayer.is_remote_client)
+        {
+            // Simulation runs on the multiplayer host only
+            _all_remote_units[vehicle] = new remote_unit(all_fuses, all_ports, vehicle, is_unit_A);
+            all_units_simulation += _all_remote_units[vehicle].simulate;
+        }
+        else if (is_unit_A)
         { 
             _all_A_units[vehicle] = new unit_A_sim(all_fuses, all_ports, vehicle, random_seed); 
             all_units_simulation += _all_A_units[vehicle].simulate;
@@ -194,6 +203,13 @@ internal static class car_spawn_handler
             disposed_unit_b.Dispose();
             _all_B_units.Remove(vehicle);
         }
+        else if (_all_remote_units.TryGetValue(vehicle, out remote_unit disposed_remote_unit))
+        {
+            Main.log($"Remove remote {vehicle.carLivery.id}");
+            all_units_simulation -= disposed_remote_unit.simulate;
+            disposed_remote_unit.Dispose();
+            _all_remote_units.Remove(vehicle);
+        }
     }
 
     private static void on_car_purge(TrainCar vehicle)
@@ -211,6 +227,9 @@ internal static class car_spawn_handler
             purge_vehicle(unit_A, session_end: true);
         foreach (TrainCar unit_B in _all_B_units.Keys.ToArray())
             purge_vehicle(unit_B, session_end: true);
+        foreach (TrainCar remote_vehicle in _all_remote_units.Keys.ToArray())
+            purge_vehicle(remote_vehicle, session_end: true);
+        multiplayer.clear_deferred_actions();
     }
 
     public static void simulate_all_units()

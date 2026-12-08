@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "electric_sim", "WE6SIM\elec
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tests", "Tests\Tests.csproj", "{D54BCED8-FD96-4FF9-9DB3-517925C65C81}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "electric_sim.Multiplayer", "WE6SIM.Multiplayer\electric_sim.Multiplayer.csproj", "{7E5E8ECC-8565-4FB5-B2B4-3D64898D44F8}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -21,6 +23,10 @@ Global
 		{D54BCED8-FD96-4FF9-9DB3-517925C65C81}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{D54BCED8-FD96-4FF9-9DB3-517925C65C81}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{D54BCED8-FD96-4FF9-9DB3-517925C65C81}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7E5E8ECC-8565-4FB5-B2B4-3D64898D44F8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7E5E8ECC-8565-4FB5-B2B4-3D64898D44F8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7E5E8ECC-8565-4FB5-B2B4-3D64898D44F8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7E5E8ECC-8565-4FB5-B2B4-3D64898D44F8}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
