@@ -13,7 +13,7 @@ internal partial class unit_A_sim
 {
     private class exciter
     {
-        const float max_exciter_voltage = 75.0f, min_exciter_voltage = 25.0f, max_exciter_current = 2000.0f, exciter_efficiency = 0.8f;
+        const float max_exciter_voltage = 75.0f, min_exciter_voltage = 15.0f, max_exciter_current = 2000.0f, exciter_efficiency = 0.8f;
         const float max_exciter_power = max_exciter_voltage * max_exciter_current;
         const float min_exciter_power = min_exciter_voltage * max_exciter_current / 2.0f;
         const float nominal_supply = 1500.0f, minimum_supply = 1200.0f, speedup_rate = 0.1f, slowdown_rate = 0.9f;
