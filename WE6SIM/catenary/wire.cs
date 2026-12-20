@@ -1,6 +1,6 @@
 // Distributed under terms and conditions of CC0 licence. See LICENCE_CC0.txt for details.
 
-#define SHOW_SHORT_MARKERS
+//#define SHOW_SHORT_MARKERS
 
 using System.Collections.Generic;
 
