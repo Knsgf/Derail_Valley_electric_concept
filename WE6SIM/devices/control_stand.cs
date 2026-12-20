@@ -177,6 +177,16 @@ internal class control_stand: electric_device
                 }
             };
         }
+        Action<float> immediate_handler = new_handler;
+        new_handler = delegate (float port_value)
+        {
+            if (multiplayer.processing_packet)
+            {
+                multiplayer.defer(() => immediate_handler(port_value));
+                return;
+            }
+            immediate_handler(port_value);
+        };
         _port_handlers   [device]           = new_handler;
         _default_settings[device]           = default_setting;
         hooked_port.ValueUpdatedInternally += new_handler;

@@ -64,6 +64,7 @@ public partial class overhead_equipment
     private quad_tree _object_tree = new([], scenery_tree_objects_per_node), _wires_tree = new([], wires_tree_objects_per_node);
 
     private substation[]? _all_substations = null;
+    private Dictionary<string, int>? _substation_indices = null;
 
     public static string? alternate_parts_file { get; set; } = null;
     public static overhead_equipment system => _system ?? throw new InvalidOperationException("Catenary not present");
@@ -266,6 +267,7 @@ public partial class overhead_equipment
             _system._all_substations[index] = all_substations[index];
             substation_indices[all_substations[index].map_location] = index;
         }
+        _system._substation_indices = substation_indices;
 
         List<wire> all_wires = 
         [..
@@ -293,6 +295,7 @@ public partial class overhead_equipment
         PlayerManager.PlayerTeleportStarted  += tracker.suspend_tracker;
         PlayerManager.PlayerTeleportFinished += tracker.resume_tracker;
         PlayerManager.PlayerChanged          += _system.restart_tracker;
+        multiplayer.substation_states_received += apply_substation_states;
         catenary_activated?.Invoke();
     }
 
@@ -310,6 +313,7 @@ public partial class overhead_equipment
         _system.store_scenery();
 #endif
         catenary_deactivated?.Invoke();
+        multiplayer.substation_states_received -= apply_substation_states;
         if (_system._OCS_ticker is not null)
         {
             var tracker = _system._OCS_ticker.GetComponent<OCS_ticker>();

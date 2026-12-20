@@ -10,6 +10,7 @@ using static UnityModManagerNet.UnityModManager;
 using LocoSim.Implementations;
 
 using electric_sim.catenary_editor;
+using electric_sim.utilities;
 using System.Diagnostics;
 
 namespace electric_sim;
@@ -56,6 +57,7 @@ public static class Main
             log("Catenary-DC started");
             mod_info = mod;
             editor_settings.set_up(mod);
+            multiplayer.set_up(mod);
         }
         catch (Exception ex)
         {

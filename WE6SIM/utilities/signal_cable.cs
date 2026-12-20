@@ -21,6 +21,9 @@ internal static class signal_cable
         transition        = 8,
         motor_breaker     = 9,
         
+        unit_A_pantograph_raised = 10,   // Actual pantograph state, for multiplayer clients
+        unit_A_sidepan_deployed  = 11,
+
         independent_brake     = 14,
         unit_A_camshaft_notch = 17,
         unit_B_camshaft_notch = 20, 
@@ -37,6 +40,9 @@ internal static class signal_cable
         reverse_current   = 0x1 << AB1_shift.reverse_current,
         transition        = 0x1 << AB1_shift.transition,
         motor_breaker     = 0x1 << AB1_shift.motor_breaker,
+
+        unit_A_pantograph_raised = 0x1 << AB1_shift.unit_A_pantograph_raised,
+        unit_A_sidepan_deployed  = 0x1 << AB1_shift.unit_A_sidepan_deployed,
 
         independent_brake     = 0x07 << AB1_shift.independent_brake,
         unit_A_camshaft_notch = 0x07 << AB1_shift.unit_A_camshaft_notch,
@@ -84,6 +90,9 @@ internal static class signal_cable
         blower_mode          = 8,
         jog                  = 9,
 
+        unit_B_pantograph_raised = 10,   // Actual pantograph state, for multiplayer clients
+        unit_B_sidepan_deployed  = 11,
+
         motor_integrity = 12
     }
     public enum BA2_signals
@@ -96,6 +105,9 @@ internal static class signal_cable
         fast_notching        = 0x1 << BA2_shift.fast_notching,
         blower_mode          = 0x1 << BA2_shift.blower_mode,
         jog                  = 0x1 << BA2_shift.jog,
+
+        unit_B_pantograph_raised = 0x1 << BA2_shift.unit_B_pantograph_raised,
+        unit_B_sidepan_deployed  = 0x1 << BA2_shift.unit_B_sidepan_deployed,
 
         motor_integrity = 0xFFF << BA2_shift.motor_integrity
     }

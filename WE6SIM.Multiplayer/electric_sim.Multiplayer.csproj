@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+	<!-- Multiplayer mod integration, loaded by electric_sim only when the Multiplayer mod is active -->
+	<PropertyGroup>
+		<AssemblyName>electric_sim.Multiplayer</AssemblyName>
+		<TargetFramework>net48</TargetFramework>
+		<LangVersion>latest</LangVersion>
+		<Nullable>enable</Nullable>
+		<WarningsAsErrors>CS8600;CS8602;CS8603</WarningsAsErrors>
+		<NoWarn>1701;1702;8981</NoWarn>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\WE6SIM\electric_sim.csproj" Private="false" />
+	</ItemGroup>
+
+	<!-- Unity and mod loader types appear in MPAPI interfaces; the game supplies both at run time -->
+	<ItemGroup>
+		<Reference Include="UnityEngine" />
+		<Reference Include="UnityEngine.CoreModule" />
+		<!-- DVMultiplayerAPI asks for 0.31.1 -->
+		<PackageReference Include="UnityModManager" Version="0.27.2" NoWarn="NU1605" />
+	</ItemGroup>
+
+	<!-- Compile only, the DLL ships with the Multiplayer mod -->
+	<ItemGroup>
+		<PackageReference Include="DVMultiplayerAPI" Version="1.1.0" PrivateAssets="all" ExcludeAssets="runtime" />
+		<PackageReference Include="Nullable" Version="1.3.1" PrivateAssets="all" />
+	</ItemGroup>
+
+	<Target Name="PostBuild" AfterTargets="PostBuildEvent">
+		<Copy SourceFiles="$(TargetPath)" DestinationFolder="../build/" />
+	</Target>
+</Project>
