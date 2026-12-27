@@ -6,7 +6,7 @@ This is an experimental heavy freight electric locomotive mod for Derail Valley.
 2. Install [Custom Car Loader](https://www.nexusmods.com/derailvalley/mods/324) (CCL) and its prerequisites,
 3. Uninstall the following mods, if they're present: **WE6-981** and **WE6SIM**,
 4. Drag and drop [Catenary-DC.zip](https://github.com/Knsgf/Derail_Valley_electric_concept/releases/download/v2.9.4/Catenary-DC.zip) into mod manager. This file contains overhead catenary, required for electric vehicles to run,
-5. Install [CatenaryForCCL.zip](https://github.com/Knsgf/CCL-OCS/releases/download/v1.2.0/CatenaryForCCL.zip), which includes support for electric locomotives made by other authors,
+5. Install [CatenaryForCCL.zip](https://github.com/Knsgf/CCL-OCS/releases/download/v1.2.2/CatenaryForCCL.zip), which includes support for electric locomotives made by other authors,
 6. (Optional) There are two versions of the locomotive, one requires buying a licence in game and the other is usable immediately without a licence. Choose either:
     * [2WE3CCL.zip](https://github.com/Knsgf/Derail_Valley_electric_concept/releases/download/v2.9.4/2WE3CCL.zip), which is no-licence version for sandbox mode or,
     * [2WE3CCL-licence.zip](https://github.com/Knsgf/Derail_Valley_electric_concept/releases/download/v2.9.4/2WE3CCL-licence.zip), whose licence costs $300k. Make sure to install [DV Custom Licences](https://github.com/WhistleWiz/dv-custom-licenses/releases) first.
