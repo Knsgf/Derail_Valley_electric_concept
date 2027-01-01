@@ -81,8 +81,13 @@ internal class battery_panel: electric_device
         toggle_port_signal(_control_BA1, (int) BA1_signals.battery, turned_on);
     }
 
-    private void control_air_toggle(float _)
+    private void control_air_toggle(float port_value)
     {
+        if (multiplayer.processing_packet)
+        {
+            multiplayer.defer(() => control_air_toggle(port_value));
+            return;
+        }
         bool sufficient_pressure = _control_air_valve.Value >= 0.5f && _control_air_pressure.Value >= 3.0f;
         _control_air.ChangeState(sufficient_pressure);
         toggle_port_signal(_control_BA1, (int) BA1_signals.control_air_usable, sufficient_pressure);
@@ -97,11 +102,21 @@ internal class battery_panel: electric_device
 
     private void jog_toggle(float jog_switch)
     {
+        if (multiplayer.processing_packet)
+        {
+            multiplayer.defer(() => jog_toggle(jog_switch));
+            return;
+        }
         toggle_port_signal(_control_BA2, (int) BA2_signals.jog, jog_switch >= 0.5f && !is_powered && !_control_air.State);
     }
 
-    private void jog_voltage(float _)
+    private void jog_voltage(float port_value)
     {
+        if (multiplayer.processing_packet)
+        {
+            multiplayer.defer(() => jog_voltage(port_value));
+            return;
+        }
         _battery_voltmeter.Value = battery_voltage(false);
     }
 

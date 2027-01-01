@@ -4,6 +4,8 @@ using System;
 
 using LocoSim.Implementations;
 
+using electric_sim.utilities;
+
 namespace electric_sim.devices;
 
 internal class electric_device: IDisposable
@@ -21,6 +23,11 @@ internal class electric_device: IDisposable
     {
         if (disposed)
             return;
+        if (multiplayer.processing_packet)
+        {
+            multiplayer.defer(() => power_status_checker());
+            return;
+        }
         bool power_toggled_on = is_powered;
         if (_currently_powered != power_toggled_on)
         {

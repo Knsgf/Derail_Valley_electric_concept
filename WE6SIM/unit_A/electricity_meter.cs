@@ -142,7 +142,7 @@ internal class electricity_meter
 
     private static void add_new_tracker(TrainCar? vehicle, SimulatedCarDebtTracker? company_tracker)
     {
-        if (vehicle == null || is_player_spawned(vehicle))
+        if (vehicle == null || is_player_spawned(vehicle) || multiplayer.is_remote_client)  // Fees are handled by the multiplayer host
             return;
         (bool is_WE, bool is_unit_A) = car_spawn_handler.is_unit_WE(vehicle);
         if (!is_WE || !is_unit_A)

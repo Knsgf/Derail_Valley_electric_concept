@@ -20,6 +20,7 @@ using LocoSim.Implementations;
 using electric_sim.circuit_sim;
 using electric_sim.devices;
 using electric_sim.unit_B;
+using electric_sim.utilities;
 
 using static electric_sim.circuit_sim.circuit;
 using static electric_sim.devices.control_stand;
@@ -150,6 +151,8 @@ internal partial class unit_A_sim: electric_device
         _roof_bus     = new(ports, is_unit_A: true);
         _pantograph   = new(unit.gameObject, _roof_bus, _appliances, _control_air, _main_breaker_closed, ports);
         _main_breaker = new(_appliances, _control_air, ports, this);
+        _pantograph.toggled         += publish_pantograph_state;
+        _pantograph.sidepan_toggled += publish_pantograph_state;
 
         _traction_motors = new traction_motor[motors];
         for (int motor_number = 1; motor_number <= motors / 2; ++motor_number)
@@ -227,6 +230,17 @@ internal partial class unit_A_sim: electric_device
 #endif
 
         _simulation_cycle = simulation_cycle().GetEnumerator();
+        publish_pantograph_state();
+    }
+
+    // Clients animate pantographs from these bits
+    private void publish_pantograph_state()
+    {
+        bool pantograph_raised = !_pantograph.stowed, sidepan_deployed = !_pantograph.sidepan_stowed;
+        if (port_value_signal_active(_control_AB1.Value, (int) AB1_signals.unit_A_pantograph_raised) != pantograph_raised)
+            toggle_port_signal(_control_AB1, (int) AB1_signals.unit_A_pantograph_raised, pantograph_raised);
+        if (port_value_signal_active(_control_AB1.Value, (int) AB1_signals.unit_A_sidepan_deployed) != sidepan_deployed)
+            toggle_port_signal(_control_AB1, (int) AB1_signals.unit_A_sidepan_deployed, sidepan_deployed);
     }
 
     private void power_toggle(bool turn_on)
@@ -301,6 +315,11 @@ internal partial class unit_A_sim: electric_device
 
     private void compressor_power_toggle(bool turn_on)
     {
+        if (multiplayer.processing_packet)
+        {
+            multiplayer.defer(() => compressor_power_toggle(turn_on));
+            return;
+        }
         toggle_port_signal(_control_AB1, (int) AB1_signals.compressor_power, turn_on);
     }
 
