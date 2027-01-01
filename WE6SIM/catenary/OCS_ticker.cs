@@ -38,6 +38,13 @@ public partial class overhead_equipment
             }
         }
 
+#if DEBUG
+        void OnGUI()
+        {
+            GUI.Box(new Rect(10, 10, 200, 30), $"{highest_substation_load:F1} A");
+        }
+#endif
+
         public void suspend_tracker()
         {
             _track_player_movement = false;

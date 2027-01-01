@@ -20,6 +20,11 @@ public partial class overhead_equipment
     private class substation: catenary_object, power_supply
     {
         const float grace_period = 5.0f;
+
+#if DEBUG
+        [JsonIgnore]
+        public static float highest_load { get; set; }
+#endif
         
         [JsonIgnore]
         private float _current_voltage, _current_load = 0.0f, _new_load, _breaker_timer = grace_period, _voltage_regulation = 0.0f;
@@ -101,6 +106,9 @@ public partial class overhead_equipment
         {
             float current_load = _current_load = _new_load;
             _new_load          = 0.0f;
+#if DEBUG
+            highest_load = Mathf.Max(highest_load, current_load);
+#endif
             if (!_shutdown)
             {
                 if (Mathf.Abs(current_load) <= maximum_load)

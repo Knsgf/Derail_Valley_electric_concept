@@ -45,6 +45,10 @@ public partial class overhead_equipment
     private static List<string>        _catenary_bundle_suffixes   = [         "",                 "_NEI" ];
     private static bool                _bundle_path_added          = false;
 
+#if DEBUG
+    private static float highest_substation_load => substation.highest_load;
+#endif
+
     private int  _last_x, _last_z;
     private int  _visible_distance_fixed = _default_rendering_distance * fixed_divider, _visibility_check_distance = (_default_rendering_distance * fixed_divider) >> 3;
     //private float _remaining_time = 1.0f;
@@ -430,6 +434,9 @@ public partial class overhead_equipment
 
     private void simulate_all_substations_load()
     {
+#if DEBUG
+        substation.highest_load = 0.0f;
+#endif
         foreach (substation current_substation in _all_substations!)
             current_substation.simulate_load();
     }
