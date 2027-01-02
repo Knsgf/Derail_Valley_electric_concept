@@ -11354,5 +11354,389 @@
     "x": 2167699,
     "z": 9055715,
     "y": 145.220825
+  },
+  {
+    "$type": "electric_sim.catenary.overhead_equipment+pole, electric_sim",
+    "orientation": {
+      "x": 0.0,
+      "y": 0.9704987,
+      "z": 0.0,
+      "w": 0.241106331
+    },
+    "x": 1874431,
+    "z": 9116052,
+    "y": 145.234146,
+    "kind": "default",
+    "pole_type": "Ground",
+    "cantilever_on_near_side": true,
+    "cantilever_on_far_side": false,
+    "anchored": false,
+    "siding_anchor": false
+  },
+  {
+    "$type": "electric_sim.catenary.overhead_equipment+pole, electric_sim",
+    "orientation": {
+      "x": 0.0,
+      "y": 0.972207844,
+      "z": 0.0,
+      "w": 0.234119281
+    },
+    "x": 1893051,
+    "z": 9080551,
+    "y": 145.265823,
+    "kind": "default",
+    "pole_type": "Ground",
+    "cantilever_on_near_side": true,
+    "cantilever_on_far_side": false,
+    "anchored": false,
+    "siding_anchor": false
+  },
+  {
+    "$type": "electric_sim.catenary.overhead_equipment+pole, electric_sim",
+    "orientation": {
+      "x": 0.0,
+      "y": 0.9787698,
+      "z": 0.0,
+      "w": 0.204962671
+    },
+    "x": 1910473,
+    "z": 9044473,
+    "y": 145.2729,
+    "kind": "default",
+    "pole_type": "Ground",
+    "cantilever_on_near_side": true,
+    "cantilever_on_far_side": false,
+    "anchored": false,
+    "siding_anchor": false
+  },
+  {
+    "$type": "electric_sim.catenary.overhead_equipment+pole, electric_sim",
+    "orientation": {
+      "x": 0.0,
+      "y": 0.987061,
+      "z": 0.0,
+      "w": 0.160344824
+    },
+    "x": 1925087,
+    "z": 9007184,
+    "y": 145.344345,
+    "kind": "default",
+    "pole_type": "Ground",
+    "cantilever_on_near_side": true,
+    "cantilever_on_far_side": false,
+    "anchored": false,
+    "siding_anchor": false
+  },
+  {
+    "$type": "electric_sim.catenary.overhead_equipment+pole, electric_sim",
+    "orientation": {
+      "x": 0.0,
+      "y": 0.9894043,
+      "z": 0.0,
+      "w": 0.145186022
+    },
+    "x": 1936920,
+    "z": 8968941,
+    "y": 145.338791,
+    "kind": "default",
+    "pole_type": "Ground",
+    "cantilever_on_near_side": true,
+    "cantilever_on_far_side": false,
+    "anchored": false,
+    "siding_anchor": false
+  },
+  {
+    "$type": "electric_sim.catenary.overhead_equipment+pole, electric_sim",
+    "orientation": {
+      "x": 0.0,
+      "y": 0.990003,
+      "z": 0.0,
+      "w": 0.141046241
+    },
+    "x": 1948362,
+    "z": 8930603,
+    "y": 145.315613,
+    "kind": "default",
+    "pole_type": "Ground",
+    "cantilever_on_near_side": true,
+    "cantilever_on_far_side": false,
+    "anchored": false,
+    "siding_anchor": false
+  },
+  {
+    "$type": "electric_sim.catenary.overhead_equipment+pole, electric_sim",
+    "orientation": {
+      "x": 0.0,
+      "y": 0.9892105,
+      "z": 0.0,
+      "w": 0.146501213
+    },
+    "x": 1959710,
+    "z": 8892197,
+    "y": 145.320618,
+    "kind": "default",
+    "pole_type": "Ground",
+    "cantilever_on_near_side": true,
+    "cantilever_on_far_side": false,
+    "anchored": false,
+    "siding_anchor": false
+  },
+  {
+    "$type": "electric_sim.catenary.overhead_equipment+pole, electric_sim",
+    "orientation": {
+      "x": 0.0,
+      "y": -0.8018147,
+      "z": 0.0,
+      "w": 0.5975727
+    },
+    "x": 1974489,
+    "z": 8842321,
+    "y": 145.338058,
+    "kind": "default",
+    "pole_type": "Ground",
+    "cantilever_on_near_side": false,
+    "cantilever_on_far_side": false,
+    "anchored": true,
+    "siding_anchor": true
+  },
+  {
+    "$type": "electric_sim.catenary.overhead_equipment+cantilever, electric_sim",
+    "cantilever_type": "Outer",
+    "steady_arm_type": "trolley",
+    "orientation": {
+      "x": 0.0,
+      "y": 0.9704987,
+      "z": 0.0,
+      "w": 0.241106331
+    },
+    "x": 1874431,
+    "z": 9116052,
+    "y": 145.234146,
+    "dual_wire": false,
+    "wire_attached": true
+  },
+  {
+    "$type": "electric_sim.catenary.overhead_equipment+cantilever, electric_sim",
+    "cantilever_type": "Inner",
+    "steady_arm_type": "trolley",
+    "orientation": {
+      "x": 0.0,
+      "y": 0.972207844,
+      "z": 0.0,
+      "w": 0.234119281
+    },
+    "x": 1893051,
+    "z": 9080551,
+    "y": 145.265823,
+    "dual_wire": false,
+    "wire_attached": true
+  },
+  {
+    "$type": "electric_sim.catenary.overhead_equipment+cantilever, electric_sim",
+    "cantilever_type": "Outer",
+    "steady_arm_type": "trolley",
+    "orientation": {
+      "x": 0.0,
+      "y": 0.9787698,
+      "z": 0.0,
+      "w": 0.204962671
+    },
+    "x": 1910473,
+    "z": 9044473,
+    "y": 145.2729,
+    "dual_wire": false,
+    "wire_attached": true
+  },
+  {
+    "$type": "electric_sim.catenary.overhead_equipment+cantilever, electric_sim",
+    "cantilever_type": "Outer",
+    "steady_arm_type": "trolley",
+    "orientation": {
+      "x": 0.0,
+      "y": 0.987061,
+      "z": 0.0,
+      "w": 0.160344824
+    },
+    "x": 1925087,
+    "z": 9007184,
+    "y": 145.344345,
+    "dual_wire": false,
+    "wire_attached": true
+  },
+  {
+    "$type": "electric_sim.catenary.overhead_equipment+cantilever, electric_sim",
+    "cantilever_type": "Inner",
+    "steady_arm_type": "trolley",
+    "orientation": {
+      "x": 0.0,
+      "y": 0.9894043,
+      "z": 0.0,
+      "w": 0.145186022
+    },
+    "x": 1936920,
+    "z": 8968941,
+    "y": 145.338791,
+    "dual_wire": false,
+    "wire_attached": true
+  },
+  {
+    "$type": "electric_sim.catenary.overhead_equipment+cantilever, electric_sim",
+    "cantilever_type": "Inner",
+    "steady_arm_type": "trolley",
+    "orientation": {
+      "x": 0.0,
+      "y": 0.9892105,
+      "z": 0.0,
+      "w": 0.146501213
+    },
+    "x": 1959710,
+    "z": 8892197,
+    "y": 145.320618,
+    "dual_wire": false,
+    "wire_attached": true
+  },
+  {
+    "$type": "electric_sim.catenary.overhead_equipment+cantilever, electric_sim",
+    "cantilever_type": "Outer",
+    "steady_arm_type": "trolley",
+    "orientation": {
+      "x": 0.0,
+      "y": 0.990003,
+      "z": 0.0,
+      "w": 0.141046241
+    },
+    "x": 1948362,
+    "z": 8930603,
+    "y": 145.315613,
+    "dual_wire": false,
+    "wire_attached": true
+  },
+  {
+    "$type": "electric_sim.catenary.overhead_equipment+wire, electric_sim",
+    "length": 49.818676,
+    "previous_pole_vertical_offset": 0.0174407959,
+    "substation": "CP750",
+    "orientation": {
+      "x": 0.0,
+      "y": 0.989213765,
+      "z": 0.0,
+      "w": 0.146478862
+    },
+    "x": 1959423,
+    "z": 8892110,
+    "y": 145.320618,
+    "wire_type": "trolley_anchor"
+  },
+  {
+    "$type": "electric_sim.catenary.overhead_equipment+wire, electric_sim",
+    "length": 40.05274,
+    "previous_pole_vertical_offset": 0.005004883,
+    "substation": "CP750",
+    "orientation": {
+      "x": 0.0,
+      "y": 0.99074465,
+      "z": 0.0,
+      "w": 0.135739326
+    },
+    "x": 1948650,
+    "z": 8930687,
+    "y": 145.315613,
+    "wire_type": "trolley"
+  },
+  {
+    "$type": "electric_sim.catenary.overhead_equipment+wire, electric_sim",
+    "length": 40.01515,
+    "previous_pole_vertical_offset": -0.0231781,
+    "substation": "CP750",
+    "orientation": {
+      "x": 0.0,
+      "y": 0.9883922,
+      "z": 0.0,
+      "w": 0.1519242
+    },
+    "x": 1936633,
+    "z": 8968855,
+    "y": 145.338791,
+    "wire_type": "trolley"
+  },
+  {
+    "$type": "electric_sim.catenary.overhead_equipment+wire, electric_sim",
+    "length": 40.0403633,
+    "previous_pole_vertical_offset": -0.005554199,
+    "substation": "CP750",
+    "orientation": {
+      "x": 0.0,
+      "y": 0.989857733,
+      "z": 0.0,
+      "w": 0.14206253
+    },
+    "x": 1925372,
+    "z": 9007279,
+    "y": 145.344345,
+    "wire_type": "trolley"
+  },
+  {
+    "$type": "electric_sim.catenary.overhead_equipment+wire, electric_sim",
+    "length": 40.0777359,
+    "previous_pole_vertical_offset": 0.07144165,
+    "substation": "CP750",
+    "orientation": {
+      "x": 0.0,
+      "y": 0.9826118,
+      "z": 0.0,
+      "w": 0.185671881
+    },
+    "x": 1910748,
+    "z": 9044593,
+    "y": 145.2729,
+    "wire_type": "trolley"
+  },
+  {
+    "$type": "electric_sim.catenary.overhead_equipment+wire, electric_sim",
+    "length": 40.0730667,
+    "previous_pole_vertical_offset": 0.007080078,
+    "substation": "CP750",
+    "orientation": {
+      "x": 0.0,
+      "y": 0.973112047,
+      "z": 0.0,
+      "w": 0.23033233
+    },
+    "x": 1892784,
+    "z": 9080414,
+    "y": 145.265823,
+    "wire_type": "trolley"
+  },
+  {
+    "$type": "electric_sim.catenary.overhead_equipment+wire, electric_sim",
+    "length": 40.09028,
+    "previous_pole_vertical_offset": 0.0316772461,
+    "substation": "CP750",
+    "orientation": {
+      "x": 0.0,
+      "y": 0.972737134,
+      "z": 0.0,
+      "w": 0.231910557
+    },
+    "x": 1874696,
+    "z": 9116192,
+    "y": 145.234146,
+    "wire_type": "trolley"
+  },
+  {
+    "$type": "electric_sim.catenary.overhead_equipment+wire, electric_sim",
+    "length": 35.8251228,
+    "previous_pole_vertical_offset": -0.0266265869,
+    "substation": "CP750",
+    "orientation": {
+      "x": 0.0,
+      "y": 0.95822686,
+      "z": 0.0,
+      "w": 0.2860094
+    },
+    "x": 1855060,
+    "z": 9146156,
+    "y": 145.260773,
+    "wire_type": "trolley"
   }
 ]
