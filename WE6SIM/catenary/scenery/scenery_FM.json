@@ -5206,5 +5206,57 @@
     "z": 6694251,
     "y": 124.051537,
     "wire_type": "wall_anchor_single"
+  },
+  {
+    "$type": "electric_sim.catenary.overhead_equipment+miscellaneous_object, electric_sim",
+    "template_name": "Signs/DropPantographs",
+    "orientation": {
+      "x": 0.0,
+      "y": 0.412551135,
+      "z": 0.0,
+      "w": 0.910934448
+    },
+    "x": 6063870,
+    "z": 6694476,
+    "y": 124.051537
+  },
+  {
+    "$type": "electric_sim.catenary.overhead_equipment+miscellaneous_object, electric_sim",
+    "template_name": "Signs/RaisePantographsOtherSide",
+    "orientation": {
+      "x": 0.0,
+      "y": 0.412551135,
+      "z": 0.0,
+      "w": 0.910934448
+    },
+    "x": 6063870,
+    "z": 6694476,
+    "y": 124.051537
+  },
+  {
+    "$type": "electric_sim.catenary.overhead_equipment+miscellaneous_object, electric_sim",
+    "template_name": "Signs/DropPantographsOtherSide",
+    "orientation": {
+      "x": 0.0,
+      "y": -0.911699951,
+      "z": 0.0,
+      "w": 0.410856664
+    },
+    "x": 6002990,
+    "z": 6732910,
+    "y": 127.264626
+  },
+  {
+    "$type": "electric_sim.catenary.overhead_equipment+miscellaneous_object, electric_sim",
+    "template_name": "Signs/RaisePantographs",
+    "orientation": {
+      "x": 0.0,
+      "y": -0.911699951,
+      "z": 0.0,
+      "w": 0.410856664
+    },
+    "x": 6002990,
+    "z": 6732910,
+    "y": 127.264626
   }
 ]
